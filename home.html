@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>🌟 Welcome to Job Board</h2>
+
+{% for job in jobs %}
+<div class="card shadow p-3 mb-3">
+<h5>{{job.title}}</h5>
+<p>{{job.company}}</p>
+<a href="/job/{{job.id}}" class="btn btn-primary btn-sm">View</a>
+</div>
+{% endfor %}
+
+{% endblock %}

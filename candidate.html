@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>👤 Candidate Dashboard</h2>
+
+<h4>📄 My Applications</h4>
+
+{% if apps %}
+    {% for a in apps %}
+    <div class="card p-3 mb-2 shadow-sm">
+        <strong>Job ID:</strong> {{a.job_id}} <br>
+        <strong>Resume:</strong> {{a.resume}}
+    </div>
+    {% endfor %}
+{% else %}
+    <p>No applications yet.</p>
+{% endif %}
+
+{% endblock %}

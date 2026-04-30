@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 shadow" style="max-width:400px; margin:auto;">
+  <h3 class="text-center mb-3">📝 Register</h3>
+
+  <form method="POST">
+    
+    <input 
+      name="username" 
+      class="form-control mb-3" 
+      placeholder="👤 Enter Username"
+      required
+    >
+
+    <input 
+      name="password" 
+      type="password"
+      class="form-control mb-3" 
+      placeholder="🔐 Enter Password"
+      required
+    >
+
+    <select name="role" class="form-control mb-3" required>
+      <option value="" disabled selected>👥 Select Role</option>
+      <option value="candidate">👤 Candidate</option>
+      <option value="employer">🧑‍💼 Employer</option>
+    </select>
+
+    <button class="btn btn-success w-100">🚀 Register</button>
+
+  </form>
+</div>
+
+{% endblock %}

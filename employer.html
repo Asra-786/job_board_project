@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>🧑‍💼 Employer Dashboard</h2>
+
+<h4>➕ Post New Job</h4>
+
+<form method="POST" class="card p-3 mb-4 shadow">
+<input name="title" class="form-control mb-2" placeholder="Job Title">
+<input name="company" class="form-control mb-2" placeholder="Company">
+<input name="location" class="form-control mb-2" placeholder="Location">
+<input name="salary" class="form-control mb-2" placeholder="Salary">
+<textarea name="description" class="form-control mb-2" placeholder="Description"></textarea>
+<button class="btn btn-warning">Post Job</button>
+</form>
+
+<h4>📋 Posted Jobs</h4>
+
+{% for job in jobs %}
+<div class="card p-2 mb-2 shadow-sm">
+<strong>{{job.title}}</strong> - {{job.company}}
+<br>
+<span class="badge bg-primary">📍 {{job.location}}</span>
+<span class="badge bg-success">💰 {{job.salary}}</span>
+</div>
+{% endfor %}
+
+{% endblock %}
