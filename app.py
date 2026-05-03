@@ -172,4 +172,4 @@ if __name__ == '__main__':
             db.session.bulk_save_objects(jobs)
             db.session.commit()
 
-    app.run(debug=True)
+    app.run(debug=True, port=5001)
